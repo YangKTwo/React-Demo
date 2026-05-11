@@ -1,0 +1,17 @@
+/* 项目 1：在此编写样式（例如正数绿色、负数红色） */
+
+.app {
+  padding: 2rem;
+}
+.h1 {
+  color: red;
+}
+.button1 {
+  color: blue;
+}
+.button2 {
+  color: green;
+}
+.button3 {
+  color: purple;
+}
